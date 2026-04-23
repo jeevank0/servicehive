@@ -1,0 +1,30 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables (keep .env.example committed)
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Test / coverage artifacts
+.coverage
+coverage.xml
+htmlcov/
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+
+# RAG persistence (only if you use chroma backend)
+.chroma/

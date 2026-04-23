@@ -1,0 +1,50 @@
+{
+  "source": "AutoStream Product Knowledge Base",
+  "version": "1.0",
+  "documents": [
+    {
+      "id": "plan_basic",
+      "type": "plan",
+      "title": "AutoStream Basic Plan",
+      "content": "Basic Plan costs $29 per month and includes up to 10 videos with 720p export quality.",
+      "metadata": {
+        "price_usd_per_month": 29,
+        "video_limit": 10,
+        "resolution": "720p",
+        "features": ["10 videos", "720p"]
+      }
+    },
+    {
+      "id": "plan_pro",
+      "type": "plan",
+      "title": "AutoStream Pro Plan",
+      "content": "Pro Plan costs $79 per month and includes unlimited videos, 4K export quality, and automatic captions.",
+      "metadata": {
+        "price_usd_per_month": 79,
+        "video_limit": "unlimited",
+        "resolution": "4K",
+        "features": ["unlimited videos", "4K", "captions"]
+      }
+    },
+    {
+      "id": "policy_refunds",
+      "type": "policy",
+      "title": "Refund Policy",
+      "content": "AutoStream does not provide refunds after 7 days from the purchase date.",
+      "metadata": {
+        "refund_window_days": 7,
+        "refund_available_after_window": false
+      }
+    },
+    {
+      "id": "policy_support",
+      "type": "policy",
+      "title": "Support Policy",
+      "content": "24/7 customer support is available only for Pro plan customers.",
+      "metadata": {
+        "support_tier": "24/7",
+        "available_for": ["Pro"]
+      }
+    }
+  ]
+}
